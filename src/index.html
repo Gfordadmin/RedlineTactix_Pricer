@@ -297,6 +297,7 @@ function act(id) {
   else if (id === "bCsvQ") return download(slug() + "_quote.csv", E.sanitizedCsv(P), "text/csv");
   else return;
   save(); render();
+  if (id === "bSample") { const n = $("#parsed"); if (n) n.innerHTML = `<p class="note">Sample proposal loaded.</p>`; }
 }
 document.addEventListener("change", (e) => {
   const t = e.target;
